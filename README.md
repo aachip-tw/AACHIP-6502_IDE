@@ -1,0 +1,2 @@
+# AACHIP-6502_IDE
+整合C &amp; ASM 6502_IDE 讓你學習6502沒煩惱
