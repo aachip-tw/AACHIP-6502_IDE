@@ -2,7 +2,7 @@
 整合C &amp; ASM 6502_IDE 讓你學習6502沒煩惱
 AACHIP 6502 IDE
 版本： v1.0
-
+ 最新下載版本 https://github.com/aachip-tw/AACHIP-6502_IDE/releases/tag/V1.0
 官方網站： www.aachup.com.tw
 
 一款適用於 Windows x64 的整合開發環境（IDE），可用於編輯與建置 6502 C 語言及組合語言程式、檢視產生的組合語言與記憶體內容，並在內建模擬器或相容的 FPGA 硬體上執行程式。
