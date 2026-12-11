@@ -3,7 +3,7 @@
 AACHIP 6502 IDE
 版本： v1.0
 
-
+教學說明  https://youtu.be/eghIVEA-5Cs
 最新下載版本 https://github.com/aachip-tw/AACHIP-6502_IDE/releases/tag/V1.0
 官方網站： www.aachip.com.tw
 
