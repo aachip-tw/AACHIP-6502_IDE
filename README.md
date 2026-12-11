@@ -78,3 +78,8 @@ FPGA Internal Memory (16KB) 選項則使用所選 FPGA 設計的內部記憶體�
 支援設計的 GPIO 記憶體映射位址為：P0=$E000、P1=$E001、P2=$E002、P3=$E003。
 
 FPGA GPIO 介面採用 8 位元連接埠。連接外部負載前，請務必確認開發板腳位定義與外部電氣連接規格。
+商標聲明與免責條款：
+Z80® 與 Zilog® 為 Zilog, Inc.（Littelfuse, Inc. 旗下公司）之註冊商標。
+65C02™ 與 W65C02S® 為 The Western Design Center, Inc. (WDC) 之商標或註冊商標。
+
+本整合開發環境（IDE）及相關工具為獨立開發之產品，與 Zilog, Inc.、Littelfuse, Inc. 或 The Western Design Center, Inc. 均無隸屬、授權或贊助關係。文中所提及之其他產品名稱與商標均分屬其各自所有者，僅用於說明硬體架構相容性之用途。
